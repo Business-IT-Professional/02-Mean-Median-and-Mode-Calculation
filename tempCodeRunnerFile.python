@@ -1,0 +1,12 @@
+list_3 = [2,34,4,34,5,4,5,3,2,34]
+frequency = {} # creating the dictionary
+for nums in list_3:
+    frequency.setdefault(nums, 0)
+    frequency[nums] = frequency [nums] + 1 #frequency[nums], the square brackets denote the key name or the key in the sense of dictionary not the
+# index number unlike in lists
+max_val = max(frequency.values())
+for nums , val in frequency.items():
+    if max_val == val:
+     print(f"The Mode of the list is : {val}")
+     break
+print("Great! you found the Mode")
